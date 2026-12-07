@@ -6,7 +6,7 @@
 
 const GUIDE_PATH = '/astryx_assets/astryx-guide.pdf';
 const GUIDE_SOURCE = 'https://github.com/sparsileg/astryx/releases/download/user-guide/astryx-guide.pdf';
-const CACHE_SECONDS = 3600;
+const CACHE_SECONDS = 600; // a new Guide shows within 10 minutes
 
 export default {
     async fetch(request, env) {
