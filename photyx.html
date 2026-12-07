@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Photyx is an experimental desktop app for astrophotography pre-processing: blink, cull, grade and prepare your subs before they reach the stacking stage.">
+<title>Photyx: cull and grade your subs before stacking | Astryx.tools</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="app-photyx">
+<div id="top" class="sky">
+
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html">Astryx</a></li>
+      <li><a href="photyx.html" aria-current="page">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html">Kansha</a></li>
+      <li><a href="mindforge.html">Mindforge</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="#get">Download Photyx</a>
+  </div>
+</nav>
+
+<header class="container hero">
+  <h1>Throw out the bad subs before they reach the stack.</h1>
+  <p class="lede">Photyx blinks through a session, measures every frame, and flags the clear outliers, so you're not eyeballing hundreds of subs one at a time. Then it fixes the headers and scripts the rest.</p>
+  <div class="btn-row">
+    <a class="btn btn-primary btn-lg" href="#get">Download Photyx</a>
+    <a class="btn btn-ghost" href="photyx-features.html">See every feature</a>
+  </div>
+  <p class="platforms">Desktop app for Windows and Linux.</p>
+  <aside class="notice" role="note">
+    <h2>Photyx is experimental</h2>
+    <p>Photyx is still in development and isn't complete. It's safe to use: rejected frames are moved to a subfolder, never changed or deleted. But its analysis and stacking results aren't for production use, so don't rely on them for your final decisions or your finished images.</p>
+  </aside>
+</header>
+
+<main class="container">
+  <div class="intro">
+    <h2>A first pass over a night's frames.</h2>
+    <p>Review, grade, label and script a session in one place, on your own machine, in FITS or XISF.</p>
+  </div>
+  <div class="cards">
+    <section class="panel-text">
+      <h3>Blink through a session</h3>
+      <p>Play, pause and step through every sub like a flipbook to spot clouds, trailing or focus drift at a glance. Keep or reject each one with a keystroke.</p>
+      <ul class="ticks">
+          <li>Rejected frames outlined in red as you play</li>
+          <li>Pixel value and sky coordinates under the cursor</li>
+          <li>Hundreds of frames culled in minutes</li>
+        </ul>
+    </section>
+    <section class="panel-text">
+      <h3>Grade every frame</h3>
+      <p>Each frame is measured for star sharpness, roundness, background brightness and star count, and judged against the rest of that target's data, usually several nights of it. Only clear outliers get flagged.</p>
+      <ul class="ticks">
+          <li>Rejections labeled by cause: optics, transparency or sky brightness</li>
+          <li>Plot any two metrics and click a point to open the frame</li>
+          <li>Override any call, and save your own thresholds</li>
+        </ul>
+    </section>
+    <section class="panel-text">
+      <h3>Preview the stack</h3>
+      <p>Frames are aligned automatically, meridian flips included, and satellite trails and cosmic rays are rejected as they're combined. It's a quick look to confirm a session is worth processing, not a finished image.</p>
+      <ul class="ticks">
+          <li>No manual star-picking</li>
+          <li>Sessions that cross the meridian line up</li>
+          <li>Final processing still belongs in dedicated software</li>
+        </ul>
+    </section>
+    <section class="panel-text">
+      <h3>Fix the headers</h3>
+      <p>View and edit any FITS or XISF keyword, and correct a mislabeled target or filter on every frame of a session at once. Metadata carries across when you convert between the two formats.</p>
+      <ul class="ticks">
+          <li>Batch edits across a whole session</li>
+          <li>Read and write FITS and XISF</li>
+          <li>One-shot color frames debayered automatically</li>
+        </ul>
+    </section>
+    <section class="panel-text">
+      <h3>Script the routine</h3>
+      <p>Chain culling, analysis, keyword edits and stacking into a macro, with conditionals, math and detailed logging. Anything you type in the console works in a macro too.</p>
+      <ul class="ticks">
+          <li>Quick Launch buttons for your favorite scripts</li>
+          <li>A personal macro library</li>
+          <li>An overnight run leaves a log you can check</li>
+        </ul>
+    </section>
+    <section class="panel-text">
+      <h3>Yours, on your machine</h3>
+      <p>Settings, macros and threshold profiles live in a local database, backed up and restored in one click. Export a session's analysis as a report and reload it later, without the original files.</p>
+      <ul class="ticks">
+          <li>Works offline</li>
+          <li>Dark and low-light themes for the observatory</li>
+          <li>Rejects never touch your originals</li>
+        </ul>
+    </section>
+  </div>
+
+  <section id="get" class="get" aria-labelledby="get-h">
+    <h2 id="get-h">Try it on your next session.</h2>
+    <p>Photyx installs on Windows and Linux. It's experimental, so check its calls against your own judgment, and tell me what it gets wrong.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="photyx-downloads.html">Download Photyx</a>
+      <a class="btn btn-ghost" href="https://github.com/sparsileg/Photyx/issues/new">Report a problem</a>
+    </div>
+    <ul class="links">
+      <li><a href="photyx-features.html">Full feature list</a></li>
+      <li><a href="https://github.com/sparsileg/Photyx">Source on GitHub</a></li>
+    </ul>
+    <p class="mac">Want it on a Mac? I don't have one to test on, so there's no macOS release yet. If you can help test one, I'd really appreciate it: <a href="https://github.com/sparsileg/Photyx/issues/new">get in touch on GitHub</a>.</p>
+  </section>
+</main>
+
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="index.html"><b>Astryx</b>Plan the night, frame the target, and read back what the rig did.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="kansha.html"><b>Kansha</b>A modern replacement for Quicken Classic: the parts you use, no clutter, and nothing to pay.</a>
+      <a href="mindforge.html"><b>Mindforge</b>Coming soon: flashcards on a schedule that adapts to your memory.</a>
+  </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg">sparsileg</a></p>
+</footer>
+</div>
+<script src="nav.js"></script>
+</body>
+</html>

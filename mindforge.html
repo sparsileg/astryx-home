@@ -3,99 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mindforge — spaced-repetition flashcards.">
-<title>Mindforge — Astryx Tools</title>
+<meta name="description" content="Mindforge is a spaced-repetition flashcard app, coming soon: decks, a review schedule that adapts to your memory, and a daily streak.">
+<title>Mindforge: flashcards on a schedule that adapts (coming soon) | Astryx.tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
-<body class="accent-mindforge">
+<body class="app-mindforge">
+<div id="top" class="sky">
 
-<header class="wrap sub-header">
-  <a class="back-link" href="index.html">&larr; Astryx.tools</a>
-  <h1 class="page-title">Mindforge</h1>
-  <p class="page-subtitle">Spaced-repetition flashcards</p>
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html">Astryx</a></li>
+      <li><a href="photyx.html">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html">Kansha</a></li>
+      <li><a href="mindforge.html" aria-current="page">Mindforge</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="container hero">
+  <p class="soon">Coming soon</p>
+  <h1>Study the cards you're about to forget.</h1>
+  <p class="lede">Mindforge will be a flashcard app with spaced repetition: cards you know well will come back less often, and the shaky ones sooner, so your study time goes where it's needed.</p>
+  <p class="platforms">Not available yet. Here's what it will do.</p>
 </header>
 
-<main class="wrap">
-  <div class="slideshow">
-    <div class="slides">
-
-      <article class="slide is-active">
-        <div class="mock-panel" aria-hidden="true">
-          <div class="panel-head"><span><span class="dot"></span>DECKS</span><span>3 active</span></div>
-          <div class="mock-list">
-            <div class="mock-row"><span class="name">Spanish Verbs</span><span class="pill">128 cards</span></div>
-            <div class="mock-row"><span class="name">Organic Chemistry</span><span class="pill">64 cards</span></div>
-            <div class="mock-row"><span class="name">Star Names</span><span class="pill">40 cards</span></div>
-          </div>
-        </div>
-        <div class="slide-text">
-          <span class="slide-eyebrow">01 &mdash; Build</span>
-          <h2>Organize what you're learning</h2>
-          <p>Group cards into decks for whatever you're studying, from language drills to exam prep.</p>
-        </div>
-      </article>
-
-      <article class="slide">
-        <div class="mock-panel" aria-hidden="true">
-          <div class="panel-head"><span><span class="dot"></span>TODAY'S REVIEW</span><span>18 due</span></div>
-          <div class="mock-flip">
-            <div class="flip-face"><span class="tag">Front</span><span class="word">&iquest;C&oacute;mo est&aacute;s?</span></div>
-            <span class="flip-arrow">&rarr;</span>
-            <div class="flip-face"><span class="tag">Back</span><span class="word">How are you?</span><span class="sub">informal</span></div>
-          </div>
-        </div>
-        <div class="slide-text">
-          <span class="slide-eyebrow">02 &mdash; Study</span>
-          <h2>Review on a schedule that adapts</h2>
-          <p>Cards you know well show up less; cards you're shaky on come back sooner, so study time goes where it's actually needed.</p>
-        </div>
-      </article>
-
-      <article class="slide">
-        <div class="mock-panel" aria-hidden="true">
-          <div class="panel-head"><span><span class="dot"></span>STREAK</span><span>23 days</span></div>
-          <div class="mock-heatmap">
-            <div class="cell" style="opacity:.9"></div><div class="cell" style="opacity:.3"></div><div class="cell" style="opacity:.7"></div><div class="cell" style="opacity:1"></div><div class="cell" style="opacity:.5"></div><div class="cell" style="opacity:.8"></div><div class="cell" style="opacity:.2"></div>
-            <div class="cell" style="opacity:.6"></div><div class="cell" style="opacity:1"></div><div class="cell" style="opacity:.4"></div><div class="cell" style="opacity:.9"></div><div class="cell" style="opacity:.7"></div><div class="cell" style="opacity:.3"></div><div class="cell" style="opacity:1"></div>
-            <div class="cell" style="opacity:.5"></div><div class="cell" style="opacity:.8"></div><div class="cell" style="opacity:1"></div><div class="cell" style="opacity:.6"></div><div class="cell" style="opacity:.2"></div><div class="cell" style="opacity:.9"></div><div class="cell" style="opacity:.7"></div>
-            <div class="cell" style="opacity:1"></div><div class="cell" style="opacity:.4"></div><div class="cell" style="opacity:.8"></div><div class="cell" style="opacity:1"></div><div class="cell" style="opacity:.6"></div><div class="cell" style="opacity:.3"></div><div class="cell" style="opacity:.9"></div>
-          </div>
-        </div>
-        <div class="slide-text">
-          <span class="slide-eyebrow">03 &mdash; Stay consistent</span>
-          <h2>Watch the habit build</h2>
-          <p>A quiet daily streak keeps momentum visible, so skipping a day feels like something worth avoiding.</p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="slide-controls">
-      <button class="nav-arrow prev" aria-label="Previous">&lsaquo;</button>
-      <div class="dots">
-        <button class="dot is-active" data-index="0" aria-label="Slide 1"></button>
-        <button class="dot" data-index="1" aria-label="Slide 2"></button>
-        <button class="dot" data-index="2" aria-label="Slide 3"></button>
+<main class="container">
+  <div class="panels">
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Organize what you're learning</h3>
+        <p>Group cards into decks for whatever you're studying, so each subject gets its own review.</p>
+        <ul class="ticks">
+          <li>As many decks as you need</li>
+          <li>From language drills to exam prep</li>
+        </ul>
       </div>
-      <button class="nav-arrow next" aria-label="Next">&rsaquo;</button>
-    </div>
+      <div class="panel-media">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-head"><span>Decks</span><span>3 active</span></div>
+          <div class="mock-row"><span>Spanish Verbs</span><span>128 cards</span></div>
+          <div class="mock-row"><span>Organic Chemistry</span><span>64 cards</span></div>
+          <div class="mock-row"><span>Star Names</span><span>40 cards</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Review on a schedule that adapts</h3>
+        <p>Each day Mindforge will show the cards that are due, and how well you know each one will decide when it comes back.</p>
+        <ul class="ticks">
+          <li>Due cards first</li>
+          <li>Easy cards spaced further apart</li>
+          <li>Missed cards brought back soon</li>
+        </ul>
+      </div>
+      <div class="panel-media">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-head"><span>Today's review</span><span>18 due</span></div>
+          <div class="mock-flip">
+            <div class="mock-face"><small>Front</small><span>¿Cómo estás?</span></div>
+            <span>&rarr;</span>
+            <div class="mock-face"><small>Back</small><span>How are you?</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Watch the habit build</h3>
+        <p>A daily streak will keep your momentum in view, so skipping a day feels like something worth avoiding.</p>
+        <ul class="ticks">
+          <li>Your streak, counted in days</li>
+        </ul>
+      </div>
+      <div class="panel-media">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-head"><span>Streak</span><span>23 days</span></div>
+          <div class="mock-heat"><i style="opacity:0.9"></i><i style="opacity:0.3"></i><i style="opacity:0.7"></i><i style="opacity:1"></i><i style="opacity:0.5"></i><i style="opacity:0.8"></i><i style="opacity:0.2"></i><i style="opacity:0.6"></i><i style="opacity:1"></i><i style="opacity:0.4"></i><i style="opacity:0.9"></i><i style="opacity:0.7"></i><i style="opacity:0.3"></i><i style="opacity:1"></i><i style="opacity:0.5"></i><i style="opacity:0.8"></i><i style="opacity:1"></i><i style="opacity:0.6"></i><i style="opacity:0.2"></i><i style="opacity:0.9"></i><i style="opacity:0.7"></i><i style="opacity:1"></i><i style="opacity:0.4"></i><i style="opacity:0.8"></i><i style="opacity:1"></i><i style="opacity:0.6"></i><i style="opacity:0.3"></i><i style="opacity:0.9"></i></div>
+        </div>
+      </div>
+    </section>
   </div>
 
-  <div class="cta-row">
-    <a class="btn primary" href="https://mindforge.astryx.tools">Open Mindforge</a>
-    <a class="btn quiet" href="https://github.com/sparsileg/mindforge" target="_blank" rel="noopener">GitHub</a>
-  </div>
+  <section class="get" aria-labelledby="soon-h">
+    <h2 id="soon-h">Mindforge is on its way.</h2>
+    <p>It isn't available yet. When it's ready, it will run in your browser and install to your phone or desktop as an app.</p>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    Built by <a href="https://github.com/sparsileg">sparsileg</a>
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="index.html"><b>Astryx</b>Plan the night, frame the target, and read back what the rig did.</a>
+      <a href="photyx.html"><b>Photyx</b>Cull, grade and prepare your subs before stacking. Experimental.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="kansha.html"><b>Kansha</b>A modern replacement for Quicken Classic: the parts you use, no clutter, and nothing to pay.</a>
   </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg">sparsileg</a></p>
 </footer>
-
+</div>
 <script src="nav.js"></script>
 </body>
 </html>

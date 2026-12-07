@@ -3,144 +3,212 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Astryx Tools — a small constellation of tools: astrophotography planning and processing, book tracking, personal finance, and flashcards.">
-<title>Astryx Tools</title>
+<meta name="description" content="Astryx is a free astrophotography planner: find targets, check the night, frame them in your rig, budget the time, and read back your ASIAir and PHD2 logs.">
+<title>Astryx: plan the night, read back the rig | Astryx.tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body class="app-astryx">
+<div id="top" class="sky">
 
-<header class="wrap">
-  <h1 class="wordmark">Astryx<span class="tld">.tools</span></h1>
-  <p class="tagline">A small constellation of tools — for the night sky, and for keeping a library, the household accounts, and a mind in order.</p>
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html" aria-current="page">Astryx</a></li>
+      <li><a href="photyx.html">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html">Kansha</a></li>
+      <li><a href="mindforge.html">Mindforge</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="https://app.astryx.tools">Try Astryx</a>
+  </div>
+</nav>
 
-  <svg class="constellation" viewBox="0 0 420 130" role="img" aria-label="Five stars joined into a constellation, one per tool">
-    <line x1="40"  y1="90" x2="125" y2="40"/>
-    <line x1="125" y1="40" x2="210" y2="85"/>
-    <line x1="210" y1="85" x2="295" y2="35"/>
-    <line x1="295" y1="35" x2="380" y2="80"/>
-    <circle class="halo s-astryx"    cx="40"  cy="90"/>
-    <circle class="halo s-collectyx" cx="125" cy="40"/>
-    <circle class="halo s-kansha"    cx="210" cy="85"/>
-    <circle class="halo s-photyx"    cx="295" cy="35"/>
-    <circle class="halo s-mindforge" cx="380" cy="80"/>
-    <circle class="star s-astryx"    cx="40"  cy="90"/>
-    <circle class="star s-collectyx" cx="125" cy="40"/>
-    <circle class="star s-kansha"    cx="210" cy="85"/>
-    <circle class="star s-photyx"    cx="295" cy="35"/>
-    <circle class="star s-mindforge" cx="380" cy="80"/>
-  </svg>
+<header class="container hero">
+  <h1>Know what to shoot before the gear goes outside.</h1>
+  <p class="lede">Astryx lays out what's in the sky tonight, when it clears your horizon, and how it frames in your rig. Then it reads your logs and tells you what the night actually delivered.</p>
+  <div class="btn-row">
+    <a class="btn btn-primary btn-lg" href="https://app.astryx.tools">Try Astryx in your browser</a>
+    <a class="btn btn-ghost" href="#get">Get the desktop app</a>
+  </div>
+  <p class="platforms">Same tools on the web, Windows and Linux.</p>
+  <figure class="hero-shot rise">
+    <img src="astryx_assets/site/vf-NGC2264.webp" width="2000" height="1250" alt="Astryx Viewfinder: the Christmas Tree Cluster and Cone Nebula, NGC 2264, framed in real sky-survey imagery at the field of view of an AT115EDT and ASI533MC Pro">
+    <figcaption>Viewfinder: the Christmas Tree Cluster and Cone Nebula framed by your own telescope and sensor, before you point the scope at it.</figcaption>
+  </figure>
 </header>
 
-<main class="wrap">
-  <div class="grid">
-
-    <!-- ASTRYX — hero card, spans the full grid width -->
-    <section class="card astryx hero">
-      <div class="hero-top">
-        <span class="hero-eyebrow">Flagship &middot; astrophotography planning</span>
-        <div class="badges"><span class="badge">web</span></div>
+<main class="container">
+  <div class="intro">
+    <h2>One clear night, from first search to last sub.</h2>
+    <p>Picking a target, checking the season, budgeting the hours, and reading back the logs all happen in one place, with your gear and sites saved once.</p>
+  </div>
+  <div class="panels">
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Find the target</h3>
+        <p>Fourteen thousand deep-sky objects, plus all the planets and a selection of interesting minor planets, searchable by whichever name you know them by. Or filter by type, size and magnitude until they become the dozen that suit your focal length and your sky.</p>
+        <ul class="ticks">
+          <li>14,000+ galaxies, nebulae and clusters, plus the planets and notable minor planets</li>
+          <li>M1, NGC 1952 or Sh2-244: the same object</li>
+          <li>A To Do List with live altitude graphs</li>
+        </ul>
       </div>
-
-      <div class="hero-body">
-        <div class="hero-copy">
-          <h2>Astryx</h2>
-          <p class="lede">Know what's worth shooting before you haul the gear outside. Astryx lays out what's in the sky tonight, when it clears your horizon, and how it'll actually frame in your rig.</p>
-
-          <ul class="card-links">
-            <li><a href="astryx-features.html">Feature List</a></li>
-            <li><a href="astryx-walkthrough.html">Walkthrough</a></li>
-            <li><a href="astryx-downloads.html">Downloads</a></li>
-          </ul>
-
-          <div class="actions">
-            <a class="btn primary" href="https://app.astryx.tools">Start using it now</a>
-            <a class="btn quiet" href="https://github.com/sparsileg/astryx" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <img class="hero-shot" src="astryx_assets/astryx_daily_visibility.avif" alt="Astryx daily visibility view">
-        </div>
+      <div class="panel-media">
+        <img src="astryx_assets/site/ts.webp" alt="Target Selection: nebulae found by common name, beside catalog, type, size and magnitude filters" width="2000" height="984" loading="lazy">
       </div>
     </section>
-
-    <!-- Secondary tools -->
-    <div class="secondary-row" style="grid-column: 1 / -1;">
-      <p class="secondary-heading">Also in the constellation</p>
-      <div class="grid">
-
-        <section class="card collectyx">
-          <h2>Collectyx</h2>
-          <div class="badges"><span class="badge">web &middot; browser storage</span><span class="badge">desktop &middot; local database</span></div>
-          <p>A media collection tracker — track what you've read, what's next, and the library you actually own. Additional media collection tracking, such as movies, will be enabled in the future.</p>
-          <ul class="card-links">
-            <li><a href="collectyx-features.html">Feature List</a></li>
-            <li><a href="collectyx-walkthrough.html">Walkthrough</a></li>
-            <li><a href="collectyx-downloads.html">Downloads</a></li>
-          </ul>
-          <div class="actions">
-            <a class="btn primary" href="https://collectyx.astryx.tools">Start using it now</a>
-            <a class="btn quiet" href="https://github.com/sparsileg/collectyx" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </section>
-
-        <section class="card kansha">
-          <h2>Kansha</h2>
-          <div class="badges"><span class="badge">desktop &middot; encrypted local book</span></div>
-          <p>Personal finance without the subscription — registers, scheduled bills, reconciling, loans, budgets, and investments with lots and cost basis. Imports your Quicken data, and everything stays encrypted on your own computer.</p>
-          <ul class="card-links">
-            <li><a href="kansha-features.html">Feature List</a></li>
-            <li><a href="kansha-walkthrough.html">Walkthrough</a></li>
-            <li><a href="kansha-downloads.html">Downloads</a></li>
-          </ul>
-          <div class="actions">
-            <a class="btn primary" href="https://github.com/sparsileg/kansha" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </section>
-
-        <section class="card photyx">
-          <h2>Photyx</h2>
-          <div class="badges"><span class="badge">desktop</span></div>
-          <p>Astrophotography pre-processing and filtering — cull, grade, and prepare your subs before they ever reach the stacking stage. Includes lightning-fast analysis, stacking preview, keyword management, and a sophisticated macro capability.</p>
-          <ul class="card-links">
-            <li><a href="photyx-features.html">Feature List</a></li>
-            <li><a href="photyx-walkthrough.html">Walkthrough</a></li>
-            <li><a href="photyx-downloads.html">Downloads</a></li>
-          </ul>
-          <div class="actions">
-            <a class="btn primary" href="https://github.com/sparsileg/Photyx" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </section>
-
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Is this the right night?</h3>
+        <p>Altitude, astronomical twilight, moon rise and set, and your own minimum altitude on one timeline, with cloud, wind and dew above it. You see exactly how many usable hours you have.</p>
+        <ul class="ticks">
+          <li>Yearly view: which months are worth it</li>
+          <li>Your horizon, not a flat 0°</li>
+          <li>Home, dark-site and travel locations</li>
+        </ul>
       </div>
-      <div class="grid">
+      <div class="panel-media">
+        <img src="astryx_assets/site/dv.webp" alt="Daily Visibility: the Spider Nebula&#x27;s altitude through the night against twilight, moon, cloud, wind and dew" width="2000" height="1516" loading="lazy">
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Let it choose</h3>
+        <p>Not sure what to shoot? The Optimizer scores every candidate for a given night on four things: how many hours it's above your minimum altitude, how high it climbs, how close it crosses the meridian to the middle of your session, and how clear of the Moon's glow it stays. Then it ranks them, and finds groups of two or three that share the dark hours.</p>
+        <ul class="ticks">
+          <li>Ranked single targets and best combinations</li>
+          <li>Coverage of the night, target by target</li>
+          <li>One click to pin the winners</li>
+        </ul>
+      </div>
+      <div class="panel-media">
+        <img src="astryx_assets/site/opt.webp" alt="Target Optimizer: the To Do List ranked for tonight, with window, altitude, centering and moon scores" width="2000" height="1516" loading="lazy" class="clip">
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-text">
+        <h3>Budget the night</h3>
+        <p>Dithers, autofocus runs, downloads and the meridian flip all take minutes you won't get back. The Sequence Planner counts every one, so the subs you plan are the subs you come home with.</p>
+        <ul class="ticks">
+          <li>Flip timed from the target's own transit</li>
+          <li>A slider for every overhead in your rig</li>
+          <li>Split one night across several targets</li>
+        </ul>
+      </div>
+      <div class="panel-media">
+        <img src="astryx_assets/site/seq.webp" alt="Sequence Planner: three targets sharing a night, with calibration, autofocus and the meridian flip on the timeline" width="2000" height="1544" loading="lazy" class="clip">
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-text">
+        <h3>See what the rig actually did</h3>
+        <p>Import your ASIAir and PHD2 logs the morning after. Astryx fuses them into one report: usable integration, guiding measured on settled frames, and what to change next time.</p>
+        <ul class="ticks">
+          <li>Guide RMS without dither settles mixed in</li>
+          <li>Calibration and dither problems in plain words</li>
+          <li>Measured overheads fed back to the planner</li>
+        </ul>
+      </div>
+      <div class="panel-media">
+        <img src="astryx_assets/site/log.webp" alt="Log Analysis: a combined ASIAir and PHD2 report for IC 63 and NGC 1333, with sub grades, usable integration, guide RMS and findings" width="2000" height="1544" loading="lazy" class="clip">
+      </div>
+    </section>
+  </div>
 
-        <section class="card mindforge">
-          <h2>Mindforge</h2>
-          <div class="badges"><span class="badge">web</span><span class="badge">pwa</span></div>
-          <p>Spaced-repetition flashcards — build decks, study on a schedule that adapts to how well you actually remember, and keep a streak going.</p>
-          <a class="learn-more" href="mindforge.html">See screenshots &amp; details &rarr;</a>
-          <div class="actions">
-            <a class="btn primary" href="https://mindforge.astryx.tools">Open Mindforge</a>
-            <a class="btn quiet" href="https://github.com/sparsileg/mindforge" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </section>
-
+  <section class="section year" aria-labelledby="year-h">
+    <h2 id="year-h">Plan the year, not just tonight.</h2>
+    <p>Every target has its season. Astryx works out when each one is well placed from your own sites, so you can line up a whole year of imaging instead of scrambling for whatever's up when the sky clears.</p>
+    <div class="year-how">
+      <div class="year-steps">
+        <div>
+          <h3>See a target's whole year</h3>
+          <p>Yearly Observability draws a target's peak altitude in darkness for every night of the next twelve months. Each night is shaded by how well placed the target is: crossing the meridian near the middle of the night, with long dark hours above your minimum altitude. Every full moon is marked.</p>
+        </div>
+        <div>
+          <h3>Know every target's best month</h3>
+          <p>Astryx works out the best month for every target at each of your locations, with its peak altitude and the months it's worth shooting.</p>
+        </div>
+        <div>
+          <h3>Line up the months ahead</h3>
+          <p>Switch your To Do List to Best Month and your targets fall under the month each one is best placed: what to shoot now, what's coming into season, and what to save for the long winter nights.</p>
+        </div>
+        <div>
+          <h3>See your whole list's year at a glance</h3>
+          <p>Year's Best charts every target on your To Do List month by month. Each month is shaded by the target's best night in it and its best month is outlined, with targets in the order they come into their best.</p>
+        </div>
+      </div>
+      <div class="year-shots">
+        <figure class="year-shot">
+          <img src="astryx_assets/site/yo.webp" alt="Yearly Observability for NGC 2264: peak altitude 60.6°, best month December, observable October to March, with each night shaded and every full moon marked" width="2000" height="910" loading="lazy">
+          <figcaption>NGC 2264 from one site: best in December, worth shooting from October to March. The yellow dots are full moons.</figcaption>
+        </figure>
+        <figure class="year-shot">
+          <img src="astryx_assets/site/yb.webp" alt="Year's Best: sixteen To Do List targets, one row each, with a column for each month from November to October; each target's best month is outlined, and they step down the chart from Abell 426 in November to the Question Mark Nebula in September" width="2000" height="941" loading="lazy">
+          <figcaption>Year's Best for part of a To Do List: the outlined months step down through the year, so you can see what comes into season next.</figcaption>
+        </figure>
       </div>
     </div>
+  </section>
 
-  </div>
+  <section class="section" aria-labelledby="record">
+    <h2 id="record">And the record keeps itself.</h2>
+    <p>Log each night once. Projects add up integration, the year fills in, and patterns you'd never spot surface on their own.</p>
+    <div class="strip">
+      <figure>
+        <img src="astryx_assets/site/il-projects.webp" alt="Imaging projects with sessions, integration and status" width="2000" height="1516" loading="lazy">
+        <figcaption>Projects total the integration on a target across every night.</figcaption>
+      </figure>
+      <figure>
+        <img src="astryx_assets/site/il-activity.webp" alt="Activity heatmap of imaging nights across a year" width="2000" height="720" loading="lazy">
+        <figcaption>Every clear night you used, on one year's grid.</figcaption>
+      </figure>
+      <figure>
+        <img src="astryx_assets/site/il-programs.webp" alt="Imaging programs showing progress through the Caldwell, Messier, NGC and Sharpless catalogs" width="2000" height="1516" loading="lazy">
+        <figcaption>Programs count your way through Messier, Caldwell and the rest.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="note" aria-labelledby="rig">
+    <h2 id="rig">Built around one imager's rig. Tell me about yours.</h2>
+    <div>
+      <p>I image with an ASIAir Pro and a one-shot color camera, so that's the setup Astryx knows best. If you shoot mono with filters, or run your night from different software, you may find something missing or not quite right for the way you work.</p>
+      <p>I'd like Astryx to work for every imager, and your feedback is how it gets there. My email address is in the app: open the About dialog.</p>
+    </div>
+  </section>
+
+  <section id="get" class="get" aria-labelledby="get-h">
+    <h2 id="get-h">Runs in your browser. Or on your desk.</h2>
+    <p>Try it at app.astryx.tools, or install the desktop app for Windows or Linux. Your data stays on your machine either way.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://app.astryx.tools">Try Astryx</a>
+      <a class="btn btn-ghost" href="astryx-downloads.html">Download for desktop</a>
+    </div>
+    <ul class="links">
+      <li><a href="astryx-walkthrough.html">Walkthrough</a></li>
+      <li><a href="astryx-features.html">Full feature list</a></li>
+      <li><a href="astryx_assets/astryx-guide.pdf">User guide (PDF)</a></li>
+      <li><a href="https://github.com/sparsileg/astryx">Source on GitHub</a></li>
+    </ul>
+    <p class="mac">Want it on a Mac? I don't have one to test on, so there's no macOS release yet. If you can help test one, I'd really appreciate it: the email address is in the About dialog.</p>
+  </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    Built by <a href="https://github.com/sparsileg">sparsileg</a>
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="photyx.html"><b>Photyx</b>Cull, grade and prepare your subs before stacking. Experimental.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="kansha.html"><b>Kansha</b>A modern replacement for Quicken Classic: the parts you use, no clutter, and nothing to pay.</a>
+      <a href="mindforge.html"><b>Mindforge</b>Coming soon: flashcards on a schedule that adapts to your memory.</a>
   </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg">sparsileg</a></p>
 </footer>
-
+</div>
 <script src="nav.js"></script>
 </body>
 </html>

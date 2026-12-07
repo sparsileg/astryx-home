@@ -593,3 +593,16 @@ footer a:hover { color: var(--ink); }
   border-radius: 4px;
 }
 body.lightbox-open { overflow: hidden; }
+
+/* Status notice, e.g. Photyx is experimental */
+.status-notice {
+  max-width: 700px;
+  margin: 0 0 2.5rem;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--accent);
+  border-left-width: 4px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.status-notice h2 { margin: 0 0 0.4rem; font-size: 1.1rem; color: var(--accent); }
+.status-notice p { margin: 0; line-height: 1.55; }
