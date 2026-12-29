@@ -1,0 +1,97 @@
+/* Feature list, walkthrough and downloads pages in the landing page look.
+   Load after site.css. So far only the Astryx pages use this; the other
+   apps' pages still use styles.css. */
+
+.apps a[aria-current="true"] { color: var(--ink); background: #24222F; }
+
+/* ---------- Title and links between an app's pages ---------- */
+.page-head { padding-top: 88px; text-align: center; }
+.page-head h1 { margin: 0; font-size: clamp(38px, 5vw, 64px); line-height: 1.04; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance; }
+.page-head .lede { margin: 20px auto 0; font-size: clamp(17px, 1.5vw, 21px); line-height: 1.5; color: var(--muted); max-width: 36em; text-wrap: pretty; }
+.subnav { margin: 32px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-size: 16px; }
+.subnav a { display: block; padding: 10px 20px; border-radius: 999px; border: 1px solid #3A3650; color: var(--ink-2); text-decoration: none; }
+.subnav a:hover { color: var(--ink); border-color: var(--accent-ink); }
+.subnav a[aria-current="page"] { color: #fff; background: var(--accent); border-color: var(--accent); }
+
+.page-main { padding-top: 72px; }
+
+/* ---------- Feature list ---------- */
+.jump { margin: 0 auto 56px; padding: 0; max-width: 1000px; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; font-size: 16px; }
+.jump a { text-underline-offset: 4px; text-decoration-color: var(--line-2); }
+
+.groups { display: flex; flex-direction: column; gap: 28px; }
+.group { display: grid; grid-template-columns: 260px 1fr; gap: 32px 48px; padding: 48px 44px; border: 1px solid var(--line); border-radius: 24px; background: var(--panel); scroll-margin-top: 90px; }
+.group h2 { margin: 0; align-self: start; position: sticky; top: 100px; font-size: 30px; line-height: 1.12; font-weight: 600; letter-spacing: -0.025em; text-wrap: balance; }
+.group ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+.group li { font-size: 17px; line-height: 1.6; color: var(--muted); padding-left: 18px; position: relative; }
+.group li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-ink); }
+.group b { color: var(--ink); font-weight: 600; }
+
+/* ---------- Downloads ---------- */
+.page-main .get { margin-top: 0; }
+.get .released { margin: 14px 0 0; font-size: 19px; }
+.dl { margin: 40px 0 0; padding: 0; list-style: none; width: 100%; max-width: 900px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.dl a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 26px 20px; border-radius: 18px; background: var(--accent); color: #fff; text-decoration: none; font-size: 22px; font-weight: 600; letter-spacing: -0.015em; box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset, 0 12px 40px -12px var(--glow); }
+.dl a:hover { color: #fff; filter: brightness(1.12); }
+.dl small { font-size: 16px; font-weight: 400; letter-spacing: 0; }
+.dl-notes { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.dl-notes section { padding: 36px 40px; border: 1px solid var(--line); border-radius: 24px; background: var(--panel); }
+.dl-notes h2 { margin: 0 0 10px; font-size: 24px; font-weight: 600; letter-spacing: -0.015em; }
+.dl-notes p { margin: 0; font-size: 17px; line-height: 1.6; color: var(--muted); }
+.dl-notes strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- Walkthrough: wide, and compact above the screenshot ---------- */
+.walk .container.wide { max-width: 1638px; }
+.walk .page-head { padding-top: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+.walk .page-head h1 { font-size: clamp(32px, 3.2vw, 44px); }
+.walk .subnav { margin: 0; }
+.walk .page-main { padding-top: 24px; }
+
+.aw-slide { display: none; }
+.aw-slide.active { display: block; }
+.aw-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px 48px; margin-bottom: 20px; min-height: 87px; }
+.aw-text { flex: 1; max-width: 62em; }
+.aw-text p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink-2); }
+.aw-text p + p { margin-top: 12px; }
+.aw-nav { display: flex; align-items: center; gap: 12px; flex-shrink: 0; white-space: nowrap; }
+.aw-nav button { font: 500 17px/1.2 inherit; font-family: inherit; font-size: 17px; font-weight: 500; padding: 12px 22px; border-radius: 999px; border: 1px solid #3A3650; background: none; color: var(--ink); cursor: pointer; }
+.aw-nav .aw-next { background: var(--accent); border-color: var(--accent); color: #fff; }
+.aw-nav button:hover:not(:disabled) { border-color: var(--accent-ink); }
+.aw-nav button:disabled { opacity: 0.4; cursor: default; }
+.aw-counter { color: var(--muted); font-size: 16px; font-variant-numeric: tabular-nums; min-width: 4em; text-align: center; }
+
+/* The frame adds 11px a side; the margins and height give that back, so
+   the screenshots keep their size. */
+.aw-frame { height: 842px; margin-inline: -11px; display: flex; align-items: flex-start; justify-content: center; }
+.aw-frame img {
+  max-width: 100%; max-height: 100%; object-fit: contain; padding: 10px; border-radius: 18px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--sky-1) 70%, #24213A), #15141C 60%);
+  border: 1px solid #2E2B40;
+  box-shadow: 0 30px 90px -40px var(--glow);
+}
+.aw-frame.aw-triptych { height: auto; flex-direction: column; align-items: center; gap: 20px; }
+.aw-frame.aw-triptych img { flex: none; max-height: 502px; }
+
+.aw-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
+.aw-dots span { width: 10px; height: 10px; border-radius: 50%; background: #4A475A; cursor: pointer; }
+.aw-dots span:hover { background: var(--muted); }
+.aw-dots span.active { background: var(--accent-ink); }
+
+@media (max-width: 1000px) {
+  .group { grid-template-columns: 1fr; }
+  .group h2 { position: static; }
+  .aw-frame { height: auto; }
+}
+@media (max-width: 760px) {
+  .page-head { padding-top: 56px; }
+  .page-main { padding-top: 48px; }
+  .subnav { gap: 6px; font-size: 15px; }
+  .subnav a { padding: 9px 14px; }
+  .walk .subnav { justify-content: flex-start; }
+  .group { padding: 32px 24px; scroll-margin-top: 16px; }
+  .group ul { grid-template-columns: 1fr; gap: 22px; }
+  .dl, .dl-notes { grid-template-columns: 1fr; }
+  .dl-notes section { padding: 28px 24px; }
+  .aw-top { flex-direction: column; min-height: 0; }
+  .aw-nav { width: 100%; justify-content: space-between; }
+}

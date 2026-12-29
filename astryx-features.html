@@ -7,254 +7,199 @@
 <title>Astryx Feature List — Astryx Tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
 </head>
-<body class="accent-astryx">
+<body class="app-astryx">
+<div id="top" class="sky">
 
-<header class="wrap sub-header">
-  <a class="back-link" href="index.html">&larr; Astryx</a>
-  <h1 class="page-title">Astryx Feature List</h1>
-  <p class="page-subtitle">Astrophotography planning and session analysis</p>
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html" aria-current="true">Astryx</a></li>
+      <li><a href="photyx.html">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html">Kansha</a></li>
+      <li><a href="mindforge.html">Mindforge</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="https://app.astryx.tools">Try Astryx</a>
+  </div>
+</nav>
+
+<header class="container page-head">
+  <h1>Astryx Feature List</h1>
+  <p class="lede">Astrophotography planning and session analysis</p>
+  <ul class="subnav" aria-label="Astryx pages">
+    <li><a href="astryx-features.html" aria-current="page">Features</a></li>
+    <li><a href="astryx-walkthrough.html">Walkthrough</a></li>
+    <li><a href="astryx-downloads.html">Downloads</a></li>
+  </ul>
 </header>
 
-<main class="wrap">
+<main class="container page-main">
+  <ul class="jump" aria-label="Feature groups">
+    <li><a href="#target-database-search">Target Database &amp; Search</a></li>
+    <li><a href="#session-planning">Session Planning</a></li>
+    <li><a href="#viewfinder">Viewfinder</a></li>
+    <li><a href="#planets-minor-planets-asteroids">Planets, Minor Planets &amp; Asteroids</a></li>
+    <li><a href="#sequence-planner">Sequence Planner</a></li>
+    <li><a href="#imaging-log-projects">Imaging Log &amp; Projects</a></li>
+    <li><a href="#log-analysis">Log Analysis</a></li>
+    <li><a href="#utilities">Utilities</a></li>
+    <li><a href="#equipment-locations">Equipment &amp; Locations</a></li>
+    <li><a href="#tutorials-help">Tutorials &amp; Help</a></li>
+    <li><a href="#cross-platform">Cross-Platform</a></li>
+    <li><a href="#data-backup">Data &amp; Backup</a></li>
+  </ul>
 
-  <section class="detail-section" style="margin-top: 0;">
+  <div class="groups">
+  <section class="group" id="target-database-search">
     <h2>Target Database &amp; Search</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>14,000+ deep-sky objects —</b> <span class="desc">a full catalogue of galaxies, nebulae, and clusters, ready to search without building your own list first.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Filter by type, size, magnitude, and constellation —</b> <span class="desc">narrow thousands of targets down to the handful worth a night's imaging time.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Cross-catalogue naming —</b> <span class="desc">find the same object whether you know it as M1, NGC1952, or Sh2-244.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>To Do List —</b> <span class="desc">build a working shortlist of targets, each with a live altitude graph so you can see at a glance which ones are worth tonight.</span></span>
-      </li>
+    <ul>
+      <li><b>More than 15,000 deep-sky objects —</b> a full catalog of galaxies, nebulae, and clusters, ready to search without building your own list first.</li>
+      <li><b>Filter by catalog, type, size, magnitude, and best month —</b> narrow thousands of targets down to the handful worth a night's imaging time from where you are.</li>
+      <li><b>Cross-catalog naming —</b> find the same object whether you know it as M1, NGC1952, or Sh2-244.</li>
+      <li><b>Imaging notes —</b> more than 500 objects come with advice on imaging them. Add your own to any target, and search them all.</li>
+      <li><b>From results to a plan —</b> send a filtered list to the Target Optimizer, or save it as an imaging program to work through.</li>
+      <li><b>To Do List —</b> build a working shortlist of targets, each with a live altitude graph so you can see at a glance which ones are worth tonight.</li>
+      <li><b>Year's Best —</b> your whole To Do List on one chart, month by month, showing when each target is at its best.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="session-planning">
     <h2>Session Planning</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Yearly Observability —</b> <span class="desc">see at a glance which months a target clears your horizon and stays clear of the moon, before you commit a night to it.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Daily Visibility —</b> <span class="desc">a full altitude and twilight timeline for a specific night, so you know exactly when a target rises above your imaging minimum and when it sets.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Target Optimizer —</b> <span class="desc">scores and ranks every candidate target for a given night against altitude, moon separation, and moon illumination, so the best combination for tonight isn't a guess.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Multi-target combo scoring —</b> <span class="desc">plans a full night across several targets, not just the single best one, accounting for the time each stays usable.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Weather strip —</b> <span class="desc">current and forecast sky conditions shown alongside your plan, so you don't cross-reference a separate app.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Multiple observer locations —</b> <span class="desc">save home, dark-sky, and travel sites, and switch between them with every view updating to match.</span></span>
-      </li>
+    <ul>
+      <li><b>Yearly Observability —</b> see at a glance which months a target climbs high enough in full darkness, and which nights the Moon spoils, before you commit to it.</li>
+      <li><b>Daily Visibility —</b> a full altitude and twilight timeline for a specific night, so you know exactly when a target rises above your imaging minimum and when it sets.</li>
+      <li><b>Cloud, wind, dew, and jet stream forecast —</b> hour by hour above the night's timeline, for tonight and the next few nights.</li>
+      <li><b>Moon separation and interference —</b> a dial shows where the Moon is relative to your target, and how much its light will matter.</li>
+      <li><b>Target Optimizer —</b> scores and ranks your candidate targets for a given night by time available, altitude, timing, and moonlight, so choosing one isn't a guess.</li>
+      <li><b>Broadband or narrowband —</b> tell Astryx which you're using, and the Moon counts for less against nebulae that suit a narrowband filter.</li>
+      <li><b>Multi-target combo scoring —</b> plans a full night across several targets, not just the single best one, accounting for the time each stays usable.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="viewfinder">
     <h2>Viewfinder</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Real sky-survey imagery —</b> <span class="desc">see what your target and its surrounding field actually look like before you point the scope at it.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Framing preview by your own gear —</b> <span class="desc">overlay your sensor's true field of view, using your saved telescope and camera combination, directly on the sky image.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Drag to recentre —</b> <span class="desc">nudge the framing box and Astryx remembers your custom center the next time you open that target.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Always current —</b> <span class="desc">navigating between targets keeps Viewfinder in sync, so it's never showing the previous object's framing.</span></span>
-      </li>
+    <ul>
+      <li><b>Real sky-survey imagery —</b> see what your target and its surrounding field actually look like before you point the scope at it.</li>
+      <li><b>Framing preview by your own gear —</b> overlay your sensor's true field of view, using your saved telescope and camera combination, directly on the sky image.</li>
+      <li><b>Rotate the camera —</b> turn the frame to fit a long target or keep a bright star out of the corner, then use the same angle at the telescope.</li>
+      <li><b>Drag to reframe —</b> move the frame across a wider view of the sky, and read off the center coordinates to enter in your capture software.</li>
+      <li><b>Annotate the field —</b> circle and name the other objects around your target, and copy the list into an imaging project.</li>
+      <li><b>Snapshot —</b> save the framing as an image, captioned with its center, rotation, telescope, and camera.</li>
+      <li><b>Always current —</b> navigating between targets keeps Viewfinder in sync, so it's never showing the previous object's framing.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="planets-minor-planets-asteroids">
+    <h2>Planets, Minor Planets &amp; Asteroids</h2>
+    <ul>
+      <li><b>Planets and minor planets as targets —</b> plan them like anything else, placed where they are on the night. Minor planet positions need the desktop app.</li>
+      <li><b>Follow one through the nights —</b> step day by day and watch it move across the sky image, past the galaxies and nebulae in its path.</li>
+      <li><b>Planets' Year —</b> a chart of the best months for each planet and a curated set of minor planets over the next twelve.</li>
+      <li><b>Asteroids in your subs (desktop app) —</b> list the asteroids crossing your field on a planned or logged night, using a JPL database with about 700,000 asteroids, with each one's track over your frame.</li>
+    </ul>
+  </section>
+  <section class="group" id="sequence-planner">
     <h2>Sequence Planner</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Time-budget an entire night —</b> <span class="desc">exposures, dithers, autofocus runs, and meridian flips accounted for, so a planned sub count matches what the night can actually deliver.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Meridian flip aware —</b> <span class="desc">flip timing is worked out from the target's own coordinates and transit time, not a flat guess.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Adjustable sliders for every overhead —</b> <span class="desc">sub gap, dither settle, autofocus duration, and flip pause each tune independently to match your rig.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Multi-target sequencing —</b> <span class="desc">split a night's imaging time across more than one target and see the resulting sub counts for each.</span></span>
-      </li>
+    <ul>
+      <li><b>Time-budget an entire night —</b> exposures, dithers, autofocus runs, calibration, and meridian flips are all accounted for, so you start with a realistic sub count.</li>
+      <li><b>Meridian flip aware —</b> flip timing is worked out from the target's own coordinates and transit time, not a flat guess.</li>
+      <li><b>Set up for your rig —</b> autofocus, guide calibration, dithering, and meridian flip timings are yours to set, and remembered for next time.</li>
+      <li><b>Learns from your logs —</b> each session log you analyze refines the time allowed between subs and for each dither.</li>
+      <li><b>Multi-target sequencing —</b> split a night's imaging time across more than one target and see the resulting sub counts for each. Use the optimized sequence, or adjust it to your liking.</li>
+      <li><b>Event-by-event detail —</b> see every calibration, autofocus run, imaging block, and flip with its start and end time, and save it as a PDF for the night.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="imaging-log-projects">
     <h2>Imaging Log &amp; Projects</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v8M4 6l3 3 3-3M2 12h10" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Track every session —</b> <span class="desc">log target, exposure, sub count, and span for each night, building a real record of what you've actually captured.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v8M4 6l3 3 3-3M2 12h10" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Projects and programs —</b> <span class="desc">group sessions under a target project, or a longer-running program spanning many targets, and see cumulative integration time roll up automatically.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v8M4 6l3 3 3-3M2 12h10" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Activity heatmap —</b> <span class="desc">a GitHub-style contribution graph of every imaging night across the year, so gaps and streaks are visible at a glance.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1v8M4 6l3 3 3-3M2 12h10" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Equipment referenced, not retyped —</b> <span class="desc">sessions link to your saved telescopes, sensors, filters, and locations, so a piece of gear in active use can't be silently deleted out from under your log.</span></span>
-      </li>
+    <ul>
+      <li><b>Track every session —</b> log the equipment, exposures, Moon, and sky conditions for each night, building a real record of what you've actually captured.</li>
+      <li><b>Projects —</b> group the sessions for one image, from first plan to finished picture, and see integration time add up by filter.</li>
+      <li><b>Programs —</b> work through the Messier or Caldwell catalog, or a list of your own, and see how many targets are left.</li>
+      <li><b>Reports —</b> see how much of each catalog you've imaged, how each program is going, and where every project stands.</li>
+      <li><b>Activity heatmap —</b> a GitHub-style contribution graph of every imaging night, year by year, so gaps and streaks are visible at a glance.</li>
+      <li><b>Equipment referenced, not retyped —</b> sessions link to your saved telescopes, sensors, filters, and locations, and a new session starts with the last one's setup.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="log-analysis">
     <h2>Log Analysis</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>ASIAir and PHD2 log parsing —</b> <span class="desc">import your imaging and guiding logs directly, no manual data entry after the session ends.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Combined Report —</b> <span class="desc">imaging and guiding data fused into one night's story, rather than two logs you have to cross-reference yourself.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Settled-frame guide RMS —</b> <span class="desc">guiding performance measured on frames that were actually tracking, not diluted by dither settles included in the average.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Calibration analysis —</b> <span class="desc">orthogonality error, rate swings, and star-lost-during-calibration events surfaced in plain language, not left buried in the raw log.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Dither directional bias —</b> <span class="desc">checks whether your dithers are actually mixing randomly across the frame or drifting in one direction session after session.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>SNR-vs-darkness check —</b> <span class="desc">flags signal-to-noise drops that happen deep in the night, when twilight can't be blamed, so a real problem doesn't hide behind a normal explanation.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Meridian flip breakdown —</b> <span class="desc">pause and flip shown as separate timeline entries, so a slow flip and a long pause aren't lumped into one unreadable number.</span></span>
-      </li>
+    <ul>
+      <li><b>ASIAir and PHD2 log parsing —</b> import your imaging and guiding logs directly, no manual data entry after the session ends.</li>
+      <li><b>Combined Report —</b> imaging and guiding data fused into one night's story, rather than two logs you have to cross-reference yourself.</li>
+      <li><b>Every sub graded —</b> Clean, Marginal, or Reject, judged from its guiding and timing, with a CSV export for your spreadsheet.</li>
+      <li><b>Findings and recommendations —</b> sixteen checks look for what went wrong, rank it by severity, and suggest which settings to change.</li>
+      <li><b>Where the night went —</b> a timeline and a time breakdown show how much went to imaging, autofocus, calibration, and flips.</li>
+      <li><b>Judged against your own rig —</b> after a few nights, Astryx learns your usual guiding and autofocus and measures each new night against them.</li>
+      <li><b>Settled-frame guide RMS —</b> guiding performance measured on frames that were actually tracking, not diluted by dither settles included in the average.</li>
+      <li><b>Calibration analysis —</b> orthogonality error, rate swings, and star-lost-during-calibration events surfaced in plain language, not left buried in the raw log.</li>
+      <li><b>Dither directional bias —</b> checks whether your dithers are actually mixing randomly across the frame or drifting in one direction session after session.</li>
+      <li><b>SNR-vs-darkness check —</b> flags signal-to-noise drops that happen deep in the night, when twilight can't be blamed, so a real problem doesn't hide behind a normal explanation.</li>
+      <li><b>Meridian flip breakdown —</b> pause and flip shown as separate timeline entries, so a slow flip and a long pause aren't lumped into one unreadable number.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="utilities">
+    <h2>Utilities</h2>
+    <ul>
+      <li><b>Sky Conditions —</b> open astronomy forecasts, live satellite clouds, and a light pollution map, already set to your location.</li>
+      <li><b>Guide Settings —</b> starting points for the ASIAIR's guide settings, worked out from your rig, your targets, and the night's wind.</li>
+      <li><b>Close Planetary Passes —</b> find the nights when a planet or minor planet passes close to a galaxy, a nebula, or another planet, as seen from your location. You set how close, and look ahead up to three years.</li>
+      <li><b>Visibility Limit —</b> estimate the faintest star or asteroid your subs should show with your equipment and sky.</li>
+      <li><b>Dust Mote Estimator —</b> measure a dust spot in your image and find out how far the speck is from the sensor, so you know which surface to clean.</li>
+    </ul>
+  </section>
+  <section class="group" id="equipment-locations">
     <h2>Equipment &amp; Locations</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Telescopes, sensors, and filters —</b> <span class="desc">save your gear once, reuse it across framing, sequencing, and logging without retyping specs.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Automatic plate scale —</b> <span class="desc">telescope and sensor combinations compute field of view and pixel scale for you.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="var(--accent)" stroke-width="1.3" rx="1.5"/><path d="M4 7h6M7 4v6" stroke="var(--accent)" stroke-width="1.3"/></svg>
-        <span><b>Delete-safe —</b> <span class="desc">equipment or a location currently referenced by a logged session can't be deleted out from under your history by accident.</span></span>
-      </li>
+    <ul>
+      <li><b>Telescopes, sensors, and filters —</b> save your gear once, reuse it across framing, sequencing, and logging without retyping specs.</li>
+      <li><b>Automatic plate scale —</b> telescope and sensor combinations compute field of view and pixel scale for you.</li>
+      <li><b>Multiple observer locations —</b> save home, dark-sky, and travel sites, and switch between them with every view updating to match.</li>
+      <li><b>Horizon profiles —</b> describe the trees and buildings around each site, and Astryx knows when a target is behind them and allows for the lost time when it plans your sequence.</li>
+      <li><b>Delete-safe —</b> equipment or a location currently referenced by a logged session can't be deleted out from under your history by accident.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="tutorials-help">
     <h2>Tutorials &amp; Help</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Guided walkthroughs —</b> <span class="desc">step-by-step tutorials for every major view, from first launch through advanced sequencing.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Resume where you left off —</b> <span class="desc">an in-progress tutorial is picked back up automatically instead of restarting from the beginning.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Full help documentation —</b> <span class="desc">every view and setting explained, opening in its own tab so it never interrupts your session.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 11 L5 6 L8 8 L12 3" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span><b>Inline tooltips —</b> <span class="desc">hover any control for a plain-language explanation of what it does.</span></span>
-      </li>
+    <ul>
+      <li><b>Guided walkthroughs —</b> step-by-step tutorials for every major view, from first launch through advanced sequencing.</li>
+      <li><b>Resume where you left off —</b> leave a tutorial partway through and pick it up later at the step where you stopped.</li>
+      <li><b>Built-in User Guide —</b> every view and setting explained and searchable inside the app. Press F1 for help with the screen you're on, or open the guide as a PDF.</li>
+      <li><b>Inline tooltips —</b> hover any control for a plain-language explanation of what it does.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="cross-platform">
     <h2>Cross-Platform</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Web and native desktop —</b> <span class="desc">run it in the browser or install a native app for Windows and Linux, with the same planning tools either way.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Five selectable themes —</b> <span class="desc">including dark and low-light options built for the observatory, with colorblind-accessible visuals throughout.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Works offline —</b> <span class="desc">the desktop build runs entirely on your own machine, no connection required once loaded.</span></span>
-      </li>
+    <ul>
+      <li><b>Web and native desktop —</b> try it in the browser with nothing to install, or install the native app for Windows or Linux, which adds asteroid checks, minor planet positions, and safer storage.</li>
+      <li><b>Five selectable themes —</b> including Dark, Light, and an all-red Night theme that protects your night vision at the telescope.</li>
+      <li><b>Works offline —</b> the desktop app plans, logs, and analyzes without a connection. Only weather forecasts, new sky images, orbit downloads, and updates need the internet.</li>
+      <li><b>Command line (desktop app) —</b> analyze a night's logs from a terminal, or a whole season's with a script.</li>
     </ul>
   </section>
-
-  <section class="detail-section">
+  <section class="group" id="data-backup">
     <h2>Data &amp; Backup</h2>
-    <ul class="feature-list detail-feature-list" style="list-style: none;">
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>Local-first —</b> <span class="desc">your targets, sessions, and settings live in a database on your own machine, not someone else's cloud.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>One-click backup and restore —</b> <span class="desc">right from the admin tools, so switching machines or recovering from a mistake doesn't cost you your log.</span></span>
-      </li>
-      <li>
-        <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><circle cx="7" cy="7" r="2" fill="var(--accent)"/></svg>
-        <span><b>PDF export —</b> <span class="desc">turn a session or report into a portable document you can save or share.</span></span>
-      </li>
+    <ul>
+      <li><b>Local-first —</b> your targets, sessions, and settings stay on your own computer, in the desktop app's database or your browser's storage, not in someone else's cloud.</li>
+      <li><b>No account, no tracking —</b> there's nothing to sign up for, and Astryx collects no statistics about how you use it.</li>
+      <li><b>Backup and restore —</b> save everything you've entered to one file, choose what to bring back, and move your data between computers or between the web and desktop versions.</li>
+      <li><b>Automatic backups —</b> Astryx saves a backup after you change your data, and the desktop app also saves one when you close it.</li>
+      <li><b>PDF export —</b> save a night's plan, a Combined Report, or a list of close planetary passes as a document you can keep or share.</li>
     </ul>
   </section>
-
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    Built by <a href="https://github.com/sparsileg">sparsileg</a>
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="photyx.html"><b>Photyx</b>Cull, grade and prepare your subs before stacking. Experimental.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="kansha.html"><b>Kansha</b>A modern replacement for Quicken Classic: the parts you use, no clutter, and nothing to pay.</a>
+      <a href="mindforge.html"><b>Mindforge</b>Coming soon: flashcards on a schedule that adapts to your memory.</a>
   </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg">sparsileg</a></p>
 </footer>
-
+</div>
+<script src="nav.js"></script>
 </body>
 </html>

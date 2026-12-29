@@ -3,74 +3,94 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Astryx downloads — astrophotography session planning.">
+<meta name="description" content="Download the Astryx desktop app for Windows or Linux.">
 <title>Astryx Downloads — Astryx Tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
 </head>
-<body class="accent-astryx">
+<body class="app-astryx">
+<div id="top" class="sky">
 
-<header class="wrap sub-header">
-  <a class="back-link" href="index.html">&larr; Astryx</a>
-  <h1 class="page-title">Astryx Downloads</h1>
-  <p class="page-subtitle">Astrophotography session planning</p>
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html" aria-current="true">Astryx</a></li>
+      <li><a href="photyx.html">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html">Kansha</a></li>
+      <li><a href="mindforge.html">Mindforge</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="https://app.astryx.tools">Try Astryx</a>
+  </div>
+</nav>
+
+<header class="container page-head">
+  <h1>Download Astryx</h1>
+  <p class="lede">Installers for Windows and Linux</p>
+  <ul class="subnav" aria-label="Astryx pages">
+    <li><a href="astryx-features.html">Features</a></li>
+    <li><a href="astryx-walkthrough.html">Walkthrough</a></li>
+    <li><a href="astryx-downloads.html" aria-current="page">Downloads</a></li>
+  </ul>
 </header>
 
-<main class="wrap">
-  <section class="detail-section releases" id="releases" style="margin-top: 0;">
-    <h2 class="detail-heading">Download latest release</h2>
-
-    <div class="release-group release-group--experimental">
-      <h3>Experimental</h3>
-      <p class="release-group__note">
-        These are the first automated builds of the Astryx desktop app
-        and are not yet verified on every platform, so use with
-        caution.  Found a
-        problem? <a href="https://github.com/sparsileg/astryx/issues/new">Report
-        it on GitHub</a>.
-      </p>
-      <ul class="release-links">
-        <li>
-          <a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-linux-x86_64.deb">
-            Ubuntu / Debian (.deb)
-          </a>
-          <span class="badge badge--experimental">experimental</span>
-        </li>
-        <li>
-          <a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-linux-x86_64.AppImage">
-            Linux AppImage
-          </a>
-          <span class="badge badge--experimental">experimental</span>
-        </li>
-        <li>
-          <a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-windows-x86_64.exe">
-            Windows (.exe)
-          </a>
-          <span class="badge badge--experimental">experimental</span>
-        </li>
-      </ul>
-    </div>
-
-    <p class="release-group__note">No macOS release yet: I don't have a Mac to
-    test on. If you'd like to help test a macOS build, I'd really appreciate
-    it. <a href="https://github.com/sparsileg/astryx/issues/new">Get in touch on GitHub</a>.</p>
-
-    <p class="release-all-link">
-      <a href="astryx_assets/astryx-guide.pdf" download>Download the User Guide (PDF) &darr;</a><br>
-      <a href="https://github.com/sparsileg/astryx/releases/latest">View
-      all release assets on GitHub &rarr;</a>
-    </p>
+<main class="container page-main">
+  <section class="get" aria-labelledby="version">
+    <h2 id="version">Latest version</h2>
+    <p class="released" id="released"><a href="https://github.com/sparsileg/astryx/releases/latest">See the version on GitHub</a></p>
+    <ul class="dl">
+      <li><a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-windows-x86_64.exe">Windows <small>Installer (.exe)</small></a></li>
+      <li><a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-linux-x86_64.deb">Ubuntu / Debian <small>Package (.deb)</small></a></li>
+      <li><a href="https://github.com/sparsileg/astryx/releases/latest/download/astryx-linux-x86_64.AppImage">Linux <small>AppImage</small></a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="astryx_assets/astryx-guide.pdf" download>Download the User Guide (PDF)</a></li>
+      <li><a href="https://github.com/sparsileg/astryx/releases/latest">View all release assets on GitHub</a></li>
+      <li><a href="https://github.com/sparsileg/astryx/issues/new">Report a problem on GitHub</a></li>
+    </ul>
   </section>
+
+  <div class="dl-notes">
+    <section>
+      <h2>On Windows</h2>
+      <p>The installer isn't signed, so Windows may warn about an unknown publisher. If it does, choose <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+    </section>
+    <section>
+      <h2>On a Mac</h2>
+      <p>No macOS release yet: I don't have a Mac to test on. If you'd like to help test a macOS build, I'd really appreciate it. <a href="https://github.com/sparsileg/astryx/issues/new">Get in touch on GitHub</a>.</p>
+    </section>
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    Built by <a href="https://github.com/sparsileg">sparsileg</a>
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="photyx.html"><b>Photyx</b>Cull, grade and prepare your subs before stacking. Experimental.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="kansha.html"><b>Kansha</b>A modern replacement for Quicken Classic: the parts you use, no clutter, and nothing to pay.</a>
+      <a href="mindforge.html"><b>Mindforge</b>Coming soon: flashcards on a schedule that adapts to your memory.</a>
   </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg">sparsileg</a></p>
 </footer>
-
+</div>
 <script src="nav.js"></script>
+<script>
+  // The release the download links fetch: GitHub's latest published one.
+  // Without an answer, the page keeps its link to GitHub.
+  fetch("https://api.github.com/repos/sparsileg/astryx/releases/latest")
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((release) => {
+      const date = new Date(release.published_at).toLocaleDateString("en-US",
+        { year: "numeric", month: "long", day: "numeric" });
+      document.getElementById("version").textContent =
+        "Version " + release.tag_name.replace(/^v/, "");
+      document.getElementById("released").textContent = "Released " + date;
+    })
+    .catch(() => {});
+</script>
 </body>
 </html>
