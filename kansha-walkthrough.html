@@ -3,228 +3,232 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kansha walk-through — local, private personal finance.">
-<title>Kansha Walkthrough</title>
+<meta name="description" content="Kansha in 21 screens: registers, bills, imports, budgets, reports and investments.">
+<title>Kansha Walkthrough — Astryx Tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script src="nav.js" defer></script>
-<style>
-  /* Page-local styles for the top-nav walkthrough layout.
-     Move into styles.css once reviewed — kept inline here for easy diffing. */
-  .walkthrough-page .wrap { max-width: 1590px; }
-
-  .aw-slide { display: none; }
-  .aw-slide.active { display: block; }
-
-  .aw-top {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 18px;
-  }
-  .aw-text { flex: 1; }
-  .aw-text p { margin: 0; color: var(--ink); }
-
-  .aw-nav {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-shrink: 0;
-    white-space: nowrap;
-  }
-  .aw-nav button {
-    font-family: inherit;
-    font-size: 0.95rem;
-    background: none;
-    border: 1px solid var(--ink);
-    color: var(--ink);
-    padding: 6px 14px;
-    cursor: pointer;
-  }
-  .aw-nav button:hover { color: var(--accent); border-color: var(--accent); }
-  .aw-nav button:disabled { opacity: 0.35; cursor: default; border-color: var(--muted); color: var(--muted); }
-  .aw-counter { color: var(--muted); font-family: monospace; min-width: 3.5em; text-align: center; }
-
-  .aw-frame {
-    height: 820px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--panel, #0000);
-  }
-  .aw-frame img { max-width: 100%; max-height: 100%; object-fit: contain; }
-
-  .aw-frame.aw-triptych {
-    height: auto;
-    flex-direction: column;
-    gap: 16px;
-  }
-  .aw-frame.aw-triptych img { flex: none; width: 100%; max-height: 480px; object-fit: contain; }
-
-  .aw-dots {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-top: 20px;
-  }
-  .aw-dots span {
-    width: 8px; height: 8px; border-radius: 50%;
-    background: var(--muted);
-    cursor: pointer;
-  }
-  .aw-dots span.active { background: var(--accent); }
-
-  @media (max-width: 720px) {
-    .aw-top { flex-direction: column; }
-    .aw-frame { height: 480px; }
-    .aw-frame.aw-triptych { flex-direction: column; height: auto; }
-    .aw-frame.aw-triptych img { max-height: 280px; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
 </head>
-<body class="walkthrough-page accent-kansha">
-<div class="wrap">
+<body class="app-kansha walk">
+<div id="top" class="sky">
 
-  <a href="kansha.html" class="back-link">&larr; Kansha</a>
+<nav class="topnav" aria-label="Apps">
+  <div class="container">
+    <a class="brand" href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"></path></svg> Astryx.tools</a>
+    <ul class="apps">
+      <li><a href="index.html">Astryx</a></li>
+      <li><a href="photyx.html">Photyx</a></li>
+      <li><a href="collectyx.html">Collectyx</a></li>
+      <li><a href="kansha.html" aria-current="true">Kansha</a></li>
+      <li><a href="mindforge.html">Mindforge</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="kansha-downloads.html">Download Kansha</a>
+  </div>
+</nav>
 
-  <h1 id="aw-title">Money at a glance</h1>
+<header class="container wide page-head">
+  <h1>Kansha Walkthrough</h1>
+  <ul class="subnav" aria-label="Kansha pages">
+    <li><a href="kansha-features.html">Features</a></li>
+    <li><a href="kansha-walkthrough.html" aria-current="page">Walkthrough</a></li>
+    <li><a href="kansha-downloads.html">Downloads</a></li>
+  </ul>
+</header>
 
+<main class="container wide page-main">
   <div id="aw-root">
 
-    <div class="aw-slide active" data-slide="1" data-title="Money at a glance">
+    <div class="aw-slide active" data-slide="1">
       <div class="aw-top">
-        <div class="aw-text"><p>Kansha keeps your household accounts on your own computer: checking, savings, cards, loans, and investments in one encrypted book, with no subscription and no account to sign up for. Insights is the home page: net worth at three year-ends, this month's income and spending, what's due in the next two weeks, and whether anything needs attention. Every screen in this walkthrough shows Kansha's built-in sample data.</p></div>
-        <div class="aw-nav"><button class="aw-prev" disabled>&larr; Back</button><span class="aw-counter">1 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Kansha keeps your household accounts on your own computer: checking, savings, cards, loans, and investments in one book, with no subscription and no sign-up. Insights is the home page: net worth, this month's spending, what's due soon, and whether anything needs attention. Every screen here shows made-up sample data.</p></div>
+        <div class="aw-nav"><button class="aw-prev" disabled>&larr; Back</button><span class="aw-counter">1 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/010-Money_at_a_glance.avif" alt="Insights home page with net worth, this month, due soon, and needs attention cards"></div>
     </div>
-    <div class="aw-slide" data-slide="2" data-title="Locked and private">
+
+    <div class="aw-slide" data-slide="2">
       <div class="aw-top">
-        <div class="aw-text"><p>Your book is one encrypted file on your own computer, and it opens only with your passphrase. There's no Kansha account, no cloud service, and no subscription. Nothing about your money is sent anywhere: if you turn on price downloads, only ticker symbols leave your computer. The passphrase also locks every backup, so keep it somewhere safe; without it, nobody can open the book, Kansha's author included.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">2 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Your book is one file on your own computer, encrypted so that it opens only with your passphrase. Your accounts, amounts and transactions are never sent anywhere. It locks every backup too, so keep it somewhere safe: nobody can open the book without it, Kansha's author included. You can also choose no passphrase, and then nothing is encrypted.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">2 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/020-Locked_and_private.avif" alt="Kansha start screen asking for the book's passphrase"></div>
     </div>
-    <div class="aw-slide" data-slide="3" data-title="Bring your Quicken data">
+
+    <div class="aw-slide" data-slide="3">
       <div class="aw-top">
         <div class="aw-text"><p>Coming from Quicken? Export one QIF file and Kansha reads your accounts, categories, tags, payees, securities, prices, and every transaction, with both sides of each transfer matched up. Nothing changes until you've seen this summary, and you can test the import first, or take a whole import back out later.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">3 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">3 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/030-Bring_your_Quicken_data.avif" alt="Import from Quicken summary with accounts and categories mapped"></div>
     </div>
-    <div class="aw-slide" data-slide="4" data-title="The register">
+
+    <div class="aw-slide" data-slide="4">
       <div class="aw-top">
-        <div class="aw-text"><p>Each account has a register: one transaction per row, the running balance down the right, and the entry line at the bottom. It works entirely from the keyboard. Scheduled and future-dated transactions sit below the line at today in italics, so next week's balance is already in view.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">4 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>One transaction per row, with the running balance down the side. Start typing a payee and Kansha completes it from last time. You can enter, change, and move around without the mouse, and Ctrl+Z takes back the last change. Scheduled transactions wait below today's line, so next week's balance is already in view.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">4 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
-      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/040-The_register.avif" alt="Checking account register"></div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/040-The_register.avif" alt="The Checking register with payees, categories, amounts and a running balance"></div>
     </div>
-    <div class="aw-slide" data-slide="5" data-title="Splits that add up">
+
+    <div class="aw-slide" data-slide="5">
       <div class="aw-top">
-        <div class="aw-text"><p>One paycheck, several destinations. A split divides a transaction across categories and transfers: gross pay, federal and state tax, and part sent straight to savings. Remainder shows a check mark when the lines add up.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">5 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>One paycheck or one shopping trip often belongs in several categories. Split it, and Kansha keeps the lines adding up to the total. Here a paycheck becomes gross pay, taxes, and a transfer to savings, all in one entry. Each line can have its own memo and tag.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">5 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
-      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/050-Splits_that_add_up.avif" alt="Split panel under a paycheck in the register"></div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/050-Splits_that_add_up.avif" alt="A paycheck split into salary, federal and state tax, and a transfer to savings"></div>
     </div>
-    <div class="aw-slide" data-slide="6" data-title="Bills it remembers">
+
+    <div class="aw-slide" data-slide="6">
       <div class="aw-top">
-        <div class="aw-text"><p>Paychecks, rent, and bills come again and again. Make each one a schedule, and Kansha reminds you when it's due or enters it by itself. An estimated bill, like electricity, can follow the average of its last few payments.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">6 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Download your transactions from your card's website as an OFX or QFX file, then import it. Kansha matches each row with what you already typed; whatever you missed waits for your approval. Vanguard and Fidelity files work too, and bank account files are still experimental. Kansha never connects to your bank.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">6 / 21</span><button class="aw-next">Next &rarr;</button></div>
+      </div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/035-Match_the_download.avif" alt="Importing a credit card download: 12 rows matched, 3 going to Review entries, and two entries not in the download"></div>
+    </div>
+
+    <div class="aw-slide" data-slide="7">
+      <div class="aw-top">
+        <div class="aw-text"><p>Search by payee, category, memo, check number, or amount, in every account or only the one you're in. Each search stays in the dock at the bottom of the window, so you can open a transaction and come back to the list. To change many at once, Find/Replace takes several conditions and backs up your book first.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">7 / 21</span><button class="aw-next">Next &rarr;</button></div>
+      </div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/045-Find_anything.avif" alt="Search results for a grocery store across all accounts"></div>
+    </div>
+
+    <div class="aw-slide" data-slide="8">
+      <div class="aw-top">
+        <div class="aw-text"><p>Paychecks, rent, and bills become schedules. Each can remind you or enter itself when it's due, for a fixed amount or an estimate from past payments.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">8 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/060-Bills_it_remembers.avif" alt="Reminders list of scheduled transactions"></div>
     </div>
-    <div class="aw-slide" data-slide="7" data-title="What&#x27;s due">
+
+    <div class="aw-slide" data-slide="9">
       <div class="aw-top">
         <div class="aw-text"><p>When something comes due, it's waiting when you open the book: enter it, skip it, or edit it first. Overdue items are flagged, and an estimate is marked so you check the amount against the real bill.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">7 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">9 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/070-Whats_due.avif" alt="Due and overdue dialog with rent, electric bill, and paycheck"></div>
     </div>
-    <div class="aw-slide" data-slide="8" data-title="The month ahead">
+
+    <div class="aw-slide" data-slide="10">
       <div class="aw-top">
         <div class="aw-text"><p>The Calendar puts every scheduled transaction on the day it falls. Tick Projected balance and each day shows what the account will hold at the end of it: the quickest way to see whether a bill lands before the paycheck that covers it.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">8 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">10 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/080-The_month_ahead.avif" alt="Calendar for October with projected balances"></div>
     </div>
-    <div class="aw-slide" data-slide="9" data-title="Loans paid down">
+
+    <div class="aw-slide" data-slide="11">
       <div class="aw-top">
-        <div class="aw-text"><p>Give a loan or mortgage its terms (amount, rate, length) and Kansha works out the payment and how much of each one goes to principal and how much to interest. The amortization table runs to the payoff date, and an extra-principal amount shows how much sooner you'd be done and how much interest you'd save. Saving the terms sets up the payment reminder, with the split worked out for each payment.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">9 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Give a loan or mortgage its terms (amount, rate, length) and Kansha works out the payment and how much of each one goes to principal and how much to interest. The amortization table runs to the payoff date, and an extra-principal amount shows how much sooner you'd be done and how much interest you'd save.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">11 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/090-Loans_paid_down.avif" alt="Loan details for an auto loan with the amortization table"></div>
     </div>
-    <div class="aw-slide" data-slide="10" data-title="Match the statement">
+
+    <div class="aw-slide" data-slide="12">
       <div class="aw-top">
-        <div class="aw-text"><p>Reconciling checks an account against its statement. Enter the statement's date and ending balance, tick what it shows, and when the difference reaches zero, finish. From then on you know Kansha and the bank agree up to that date.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">10 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Reconciling checks an account against its statement. Enter the statement's date and ending balance, tick what it shows, and when the difference reaches zero, finish. From then on you know Kansha and the bank agree up to that date. This one is still 20.04 away.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">12 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
-      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/100-Match_the_statement.avif" alt="Reconciling checking against a September statement"></div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/100-Match_the_statement.avif" alt="Reconciling an account, with a difference that is not yet zero"></div>
     </div>
-    <div class="aw-slide" data-slide="11" data-title="Where the money went">
+
+    <div class="aw-slide" data-slide="13">
       <div class="aw-top">
         <div class="aw-text"><p>Reports cover spending, net worth, investing, and tax. Pick a date range, expand or collapse the categories, and click any amount to see the transactions behind it. Save the reports you run often, and export them to CSV or PDF.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">11 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">13 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
-      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/110-Where_the_money_went.avif" alt="Income/Expense by Category report for last year"></div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/110-Where_the_money_went.avif" alt="Income/Expense by Category report"></div>
     </div>
-    <div class="aw-slide" data-slide="12" data-title="A budget to steer by">
+
+    <div class="aw-slide" data-slide="14">
       <div class="aw-top">
-        <div class="aw-text"><p>Create a budget and Kansha fills in this year from last year's actual spending, so you start from real numbers rather than a blank grid. Each month shows budget, actual, and what's left, and the bar at the top tracks the whole year. Change any month by typing in it, set a month from its average, or copy a month across the year. Graph View shows the same figures as a chart.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">12 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Create a budget and Kansha fills it in from your last 12 months, or from a year you choose, so you start from real numbers rather than a blank grid. Annual View shows budget, actual, and what's left for each month, and the bar at the top tracks the whole year. Change any month by typing in it, or copy a month across the year.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">14 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/120-A_budget_to_steer_by.avif" alt="Annual budget view with monthly budget, actual, and balance by category"></div>
     </div>
-    <div class="aw-slide" data-slide="13" data-title="Net worth over time">
+
+    <div class="aw-slide" data-slide="15">
+      <div class="aw-top">
+        <div class="aw-text"><p>Graph View shows the same budget as bars, for a month or a longer period. Where you've gone over, the bar is striped and says by how much. Insights can carry a small version of this on your home page.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">15 / 21</span><button class="aw-next">Next &rarr;</button></div>
+      </div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/124-Budget_bars.avif" alt="Budget Graph View for October with a bar for each category, striped where it is over budget"></div>
+    </div>
+
+    <div class="aw-slide" data-slide="16">
+      <div class="aw-top">
+        <div class="aw-text"><p>Historical Budgets puts the years side by side: what you planned, what you spent, and the difference. It's a good place to look before you set next year's numbers.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">16 / 21</span><button class="aw-next">Next &rarr;</button></div>
+      </div>
+      <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/127-Budgets_year_by_year.avif" alt="Historical Budgets report comparing 2025 and 2026 by category"></div>
+    </div>
+
+    <div class="aw-slide" data-slide="17">
       <div class="aw-top">
         <div class="aw-text"><p>The Net Worth report shows assets, liabilities, and net worth at the end of each month, as a graph and as a table of every account behind it. The Tax reports gather what you need at tax time: a summary by tax category, a schedule by form and line, and capital gains from the lots you sold.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">13 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">17 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/130-Net_worth_over_time.avif" alt="Net Worth report with monthly bars and account balances"></div>
     </div>
-    <div class="aw-slide" data-slide="14" data-title="Every holding">
+
+    <div class="aw-slide" data-slide="18">
       <div class="aw-top">
-        <div class="aw-text"><p>The Investments screen shows every holding in every account at today's prices: shares, market value, gain or loss, and the day's change. Price download is optional, and when it's on, only ticker symbols ever leave your computer.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">14 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>The Investments screen shows every holding in every account at today's prices: shares, market value, gain or loss, and the day's change. Price download is optional, and when it's on, only ticker symbols are sent.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">18 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/140-Every_holding.avif" alt="Investments screen with brokerage and Roth IRA holdings"></div>
     </div>
-    <div class="aw-slide" data-slide="15" data-title="Sell the right shares">
+
+    <div class="aw-slide" data-slide="19">
       <div class="aw-top">
         <div class="aw-text"><p>Kansha keeps every lot with its acquisition date and cost basis. When you sell, choose the lots yourself or let the lot method pick them, and capital gains come out right at tax time.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">15 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">19 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/150-Sell_the_right_shares.avif" alt="Sell dialog with the lot picker"></div>
     </div>
-    <div class="aw-slide" data-slide="16" data-title="Entries you approve">
+
+    <div class="aw-slide" data-slide="20">
       <div class="aw-top">
-        <div class="aw-text"><p><code>kansha add</code> records a purchase from a terminal without opening the app, and entry files can come from a script. They wait here until you approve them, and one with a category Kansha doesn't know is flagged before it touches your accounts.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">16 / 17</span><button class="aw-next">Next &rarr;</button></div>
+        <div class="aw-text"><p>Entries can also arrive from outside the app: from a file a script writes or, on Linux, from <code>kansha add</code> in a terminal. They wait here until you approve them, and one with a category Kansha doesn't know is flagged before it touches your accounts.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">20 / 21</span><button class="aw-next">Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/160-Entries_you_approve.avif" alt="Review entries window with three entries from a laptop"></div>
     </div>
-    <div class="aw-slide" data-slide="17" data-title="Backups you can check">
+
+    <div class="aw-slide" data-slide="21">
       <div class="aw-top">
-        <div class="aw-text"><p>Kansha backs up the book by itself: when it closes, a few minutes after a change, and before anything big such as an import. Each backup is one encrypted file, so it can sit on a cloud drive without the service being able to read it. Restoring shows the backup beside the current book, account by account, before anything is replaced.</p></div>
-        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">17 / 17</span><button class="aw-next" disabled>Next &rarr;</button></div>
+        <div class="aw-text"><p>Kansha backs up the book by itself: when it closes, a few minutes after a change, and before anything big such as an import. Each backup is encrypted like your book, so it can sit on a cloud drive unread. Restoring compares it with the current book, account by account, before anything is replaced.</p></div>
+        <div class="aw-nav"><button class="aw-prev">&larr; Back</button><span class="aw-counter">21 / 21</span><button class="aw-next" disabled>Next &rarr;</button></div>
       </div>
       <div class="aw-frame"><img class="zoomable" src="kansha_assets/walkthrough/170-Backups_you_can_check.avif" alt="Restore from backup comparing the backup with the current book"></div>
     </div>
 
     <div class="aw-dots"></div>
+
   </div>
+</main>
 
+<footer class="container more">
+  <h2>More from Astryx.tools</h2>
+  <div class="more-grid">
+      <a href="index.html"><b>Astryx</b>Plan the night, frame the target, and read back what the rig did.</a>
+      <a href="photyx.html"><b>Photyx</b>Cull, grade and prepare your subs before stacking. Experimental.</a>
+      <a href="collectyx.html"><b>Collectyx</b>Track what you&#x27;ve read, what&#x27;s next, and what you own.</a>
+      <a href="mindforge.html"><b>Mindforge</b>Coming soon: flashcards on a schedule that adapts to your memory.</a>
+  </div>
+  <p class="credit">Built by <a href="https://github.com/sparsileg" target="_blank" rel="noopener">sparsileg</a></p>
+</footer>
 </div>
-
 <script>
 (function () {
   var root = document.getElementById('aw-root');
   var slides = Array.prototype.slice.call(root.querySelectorAll('.aw-slide'));
   var dotsWrap = root.querySelector('.aw-dots');
-  var title = document.getElementById('aw-title');
   var current = 0;
 
   slides.forEach(function (_, i) {
@@ -242,7 +246,6 @@
     current = i;
     slides[current].classList.add('active');
     dots[current].classList.add('active');
-    title.textContent = slides[current].getAttribute('data-title');
   }
 
   root.addEventListener('click', function (e) {
@@ -256,6 +259,6 @@
   });
 })();
 </script>
-
+<script src="nav.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 /* Feature list, walkthrough and downloads pages in the landing page look.
-   Load after site.css. So far only the Astryx pages use this; the other
-   apps' pages still use styles.css. */
+   Load after site.css. The Astryx and Kansha pages use this;
+   Photyx and Collectyx still use styles.css. */
 
 .apps a[aria-current="true"] { color: var(--ink); background: #24222F; }
 
@@ -31,6 +31,7 @@
 .page-main .get { margin-top: 0; }
 .get .released { margin: 14px 0 0; font-size: 19px; }
 .dl { margin: 40px 0 0; padding: 0; list-style: none; width: 100%; max-width: 900px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.dl.two { grid-template-columns: repeat(2, 1fr); max-width: 600px; }
 .dl a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 26px 20px; border-radius: 18px; background: var(--accent); color: #fff; text-decoration: none; font-size: 22px; font-weight: 600; letter-spacing: -0.015em; box-shadow: 0 0 0 1px rgba(255,255,255,0.08) inset, 0 12px 40px -12px var(--glow); }
 .dl a:hover { color: #fff; filter: brightness(1.12); }
 .dl small { font-size: 16px; font-weight: 400; letter-spacing: 0; }
@@ -90,7 +91,7 @@
   .walk .subnav { justify-content: flex-start; }
   .group { padding: 32px 24px; scroll-margin-top: 16px; }
   .group ul { grid-template-columns: 1fr; gap: 22px; }
-  .dl, .dl-notes { grid-template-columns: 1fr; }
+  .dl, .dl.two, .dl-notes { grid-template-columns: 1fr; }
   .dl-notes section { padding: 28px 24px; }
   .aw-top { flex-direction: column; min-height: 0; }
   .aw-nav { width: 100%; justify-content: space-between; }

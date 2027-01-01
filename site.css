@@ -1,5 +1,5 @@
-/* astryx.tools landing pages (one per app). The older feature, walkthrough
-   and downloads pages still use styles.css. Each page sets its accent on
+/* astryx.tools landing pages (one per app). The feature, walkthrough and
+   downloads pages add pages.css (Photyx and Collectyx still use styles.css). Each page sets its accent on
    <body> with an app-* class. */
 
 :root {
